@@ -41,6 +41,7 @@ Git, GitHub
   ┣━ documentation/
   ┣━ pages/
   ┣━ index.html
+  ┣━ sitemap.xml
   ┣━ README.md
   ┗━ .gitignore
 ```
