@@ -66,7 +66,7 @@ You can choose from the following option
 
 ## Documentation
 <a href="documentation/designs.pdf">Figma Designs</a><br>
-<a href="documentation/sitemap.jpg">Sitemap Diagram</a>
+<a href="documentation/sitemap.jpg">Sitemap Diagram</a><br>
 <a href="https://my-favourite-albums.mmurphy0.workers.dev/sitemap.xml">XML Sitemap</a>
 
 ## Sitemap
