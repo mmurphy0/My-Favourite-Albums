@@ -43,7 +43,6 @@ Git, GitHub
   ┣━ script.js
   ┣━ sitemap.xml
   ┣━ README.md
-  ┣━ agents.md
   ┗━ .gitignore
 ```
 
