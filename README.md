@@ -37,12 +37,13 @@ Git, GitHub
   ┣━ css/
   ┃   ┣━ index/
   ┃   ┗━ album pages/
-  ┣━ js/
   ┣━ documentation/
   ┣━ pages/
   ┣━ index.html
+  ┣━ script.js
   ┣━ sitemap.xml
   ┣━ README.md
+  ┣━ agents.md
   ┗━ .gitignore
 ```
 
