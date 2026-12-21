@@ -3,7 +3,11 @@ body {
     padding: 0;
 }
 
-.header {
+header {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 40px;
     position: sticky;
     top: 0;
     z-index: 2;
@@ -13,7 +17,25 @@ body {
     box-sizing: border-box;
 }
 
+@media (max-width: 600px) {
+    header{
+        flex-direction: column;
+        align-items: center;
+        gap: 0px;
+    }
+}
+
+.header_title {
+    margin-top: 2px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+
 nav {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
     position: sticky;
     top: 0;
     z-index: 1;
@@ -21,6 +43,7 @@ nav {
     margin-top: 10px;
     margin-left: 10px;
     margin-right: 10px;
+    margin-bottom: 5px;
     justify-content: center;
 }
 
@@ -29,6 +52,7 @@ ul {
     justify-content: center;
     align-items: center;
     padding: 0;
+    margin: 0;
 }
 
 li {
