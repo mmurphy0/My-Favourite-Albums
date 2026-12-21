@@ -66,6 +66,10 @@ a {
     margin-bottom: 10px;
 }
 
+.viewalbum_button a:hover {
+    text-decoration: underline;
+}
+
 footer {
     padding: 30px;
 }
