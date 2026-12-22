@@ -3,7 +3,7 @@
     <head>
         <meta charset="UTF-8">
         <title>The Bends - My Favourite Albums</title>
-        <meta name="viewport" content="width=device-width, initial-scale = 1.0">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <link rel="stylesheet" href="../css/album pages/layout.css">
         <link rel="stylesheet" href="../css/album pages/colours.css">
         <link rel="stylesheet" href="../css/album pages/fonts.css">
@@ -11,35 +11,49 @@
         <script src="../script.js"></script>
     </head>
     <body>
-        <div class="albuminfo" style="background-color: rgb(2,0,1);">
-            <div class="left">
-                <img src="../Assets/Images/thebends.jpg" width="300" height="300" alt="The Bends album cover by Radiohead">
-                <h3 style="color: rgb(219,33,31);">
-                    The Bends<br>
-                    Radiohead<br><br>
-                    1995
-                </h3>
+        <header>
+            <div class="header_title">
+                <h1>My Favourite Albums</h1>
             </div>
-            <div class="right">
-                <h3 style="color: rgb(219,33,31);">
-                    1. Planet Telex<br>
-                    2. The Bends<br>
-                    3. High and Dry<br>
-                    4. Fake Plastic Trees<br>
-                    5. Bones<br>
-                    6. (Nice Dream)<br>
-                    7. Just<br>
-                    8. My Iron Lung<br>
-                    9. Bullet Proof ... I WIsh I Was<br>
-                    10. Black Star<br>
-                    11. Sulk<br>
-                    12. Street Spirit (Fade Out)<br><br>
-                </h3>
-                
-                <h3>
-                    <a href="https://music.apple.com/gb/album/the-bends/1097862703" style="color: rgb(219,33,31);">Open in Apple Music</a><br><br>
-                    <a href="#" onclick="history.back(); return false;" style="color: rgb(219,33,31);">Back</a>
-                </h3>
+            <nav>
+                <ul class="top-level">
+                    <li><a class="navbarlink" href="../index.html" >Home</a></li>
+                    <li><a class="navbarlink" href="https://music.apple.com/gb/album/the-bends/1097862703">Apple Music</a></li>
+                    <li><a class="navbarlink" href="https://open.spotify.com/album/35UJLpClj5EDrhpNIi4DFg">Spotify</a></li>
+                </ul>
+            </nav>
+        </header>
+        <div class="centrepage">
+            <div class="content">
+                <div class="albuminfo" style="background-color: rgb(2,0,1);">
+                    <div class="left">
+                        <img src="../Assets/Images/thebends.jpg" width="300" height="300" alt="The Bends album cover by Radiohead">
+                        <h3 style="color: rgb(219,33,31);">
+                            The Bends<br>
+                            Radiohead<br><br>
+                            1995
+                        </h3>
+                    </div>
+                    <div class="right">
+                        <h3 style="color: rgb(219,33,31);">
+                            1. Planet Telex<br>
+                            2. The Bends<br>
+                            3. High and Dry<br>
+                            4. Fake Plastic Trees<br>
+                            5. Bones<br>
+                            6. (Nice Dream)<br>
+                            7. Just<br>
+                            8. My Iron Lung<br>
+                            9. Bullet Proof ... I WIsh I Was<br>
+                            10. Black Star<br>
+                            11. Sulk<br>
+                            12. Street Spirit (Fade Out)<br><br>
+                        </h3>
+                    </div>
+                </div>
+                <div>
+                    <iframe allow="autoplay *; encrypted-media *;" frameborder="0" height="450" class="applemusic" sandbox="allow-forms allow-popups allow-same-origin allow-scripts allow-storage-access-by-user-activation allow-top-navigation-by-user-activation" src="https://embed.music.apple.com/gb/album/the-bends/1097862703"></iframe>
+                </div><br><br>
             </div>
         </div>
             <footer>
@@ -51,7 +65,7 @@
                     <a class="footerlink" href="../index.html">Home</a><br>
                     <a class="footerlink" href="https://music.apple.com/gb/album/the-bends/1097862703">Listen on Apple Music</a><br>
                     <a class="footerlink" href="https://open.spotify.com/album/35UJLpClj5EDrhpNIi4DFg">Listen on Spotify</a><br><br>
-                <a href="https://github.com/mmurphy0/Favourite-Albums-Page" target="_blank"><img src="../Assets/Images/githublogo.png" width="30" height="30" align="right" alt="GitHub"></a>
+                <a class="footerlink" href="https://github.com/mmurphy0/Favourite-Albums-Page" target="_blank"><img src="../Assets/Images/githublogo.png" width="30" height="30" align="right" alt="GitHub"></a>
                 </div>
             </div>
         </footer>

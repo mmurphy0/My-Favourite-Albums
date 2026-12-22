@@ -11,46 +11,62 @@
         <script src="../script.js"></script>
     </head>
     <body>
-        <div class="header">
-            <h1>My Favourite Albums</h1>
-        </div>
-        <nav>
-            <ul class="top-level">
-                <li><a href="../index.html">Home</a></li>
-                <li><a href="https://music.apple.com/gb/album/dig-out-your-soul/1517495355">Open in Apple Music</a></li>
-            </ul>
-        </nav>
+        <header>
+            <div class="header_title">
+                <h1>My Favourite Albums</h1>
+            </div>
+            <nav>
+                <ul class="top-level">
+                    <li><a class="navbarlink" href="../index.html" >Home</a></li>
+                    <li><a class="navbarlink" href="https://music.apple.com/gb/album/dig-out-your-soul/1517495355">Apple Music</a></li>
+                    <li><a class="navbarlink" href="https://open.spotify.com/album/5FrfVYN3RcmHt9CqQQ1A8e">Spotify</a></li>
+                </ul>
+            </nav>
+        </header>
         <div class="centrepage">
-            <div class="albuminfo" style="background-color: rgb(85,42,34);">
-                <div class="left">
-                    <img src="../Assets/Images/digoutyoursoul.jpg" width="300" height="300" alt="Dig Out Your Soul album cover by Oasis">
-                    <h3 style="color: whitesmoke;">
-                        Dig Out Your Soul<br>
-                        Oasis<br><br>
-                        2008
-                    </h3>
+            <div class="content">
+                <div class="albuminfo" style="background-color: rgb(85,42,34);">
+                    <div class="left">
+                        <img src="../Assets/Images/digoutyoursoul.jpg" width="300" height="300" alt="Dig Out Your Soul album cover by Oasis">
+                        <h3 style="color: whitesmoke;">
+                            Dig Out Your Soul<br>
+                            Oasis<br><br>
+                            2008
+                        </h3>
+                    </div>
+                    <div class="right" style="color: whitesmoke;">
+                        <h3>
+                            1. Bag It Up<br>
+                            2. The Turning<br>
+                            3. Waiting For The Rapture<br>
+                            4. The Shock Of The Lightning<br>
+                            5. I'm Outta Time<br>
+                            6. (Get Off Your) High Horse Lady<br>
+                            7. Falling Down<br>
+                            8. To Be Where There's Life<br>
+                            9. Ain't Got Nothin'<br>
+                            10. The Nature Of Reality<br>
+                            11. Soldier On<br><br><br>
+                        </h3>
+                    </div>
                 </div>
-                <div class="right" style="color: whitesmoke;">
-                    <h3>
-                        1. Bag It Up<br>
-                        2. The Turning<br>
-                        3. Waiting For The Rapture<br>
-                        4. The Shock Of The Lightning<br>
-                        5. I'm Outta Time<br>
-                        6. (Get Off Your) High Horse Lady<br>
-                        7. Falling Down<br>
-                        8. To Be Where There's Life<br>
-                        9. Ain't Got Nothin'<br>
-                        10. The Nature Of Reality<br>
-                        11. Solder On<br><br><br>
-                    </h3>
-                </div>
+                <div>
+                    <iframe allow="autoplay *; encrypted-media *;" frameborder="0" height="450" class="applemusic" sandbox="allow-forms allow-popups allow-same-origin allow-scripts allow-storage-access-by-user-activation allow-top-navigation-by-user-activation" src="https://embed.music.apple.com/gb/album/dig-out-your-soul/1517495355"></iframe>
+                </div><br><br>
             </div>
         </div>
     </body>
     <footer>
         <div class="footer_content">
-                <h3>My Favourite Albums</h3></a>
+            <div class="leftfooter" style="margin-bottom: 35px;">
+                <h2>My Favourite Albums</h2>
+            </div>
+            <div class="rightfooter" style="min-width: 200px">
+                <a class="footerlink" href="../index.html">Home</a><br>
+                <a class="footerlink" href="https://music.apple.com/gb/album/dig-out-your-soul/1517495355">Listen on Apple Music</a><br>
+                <a class="footerlink" href="https://open.spotify.com/album/5FrfVYN3RcmHt9CqQQ1A8e">Listen on Spotify</a><br><br>
+                <a class="footerlink" href="https://github.com/mmurphy0/Favourite-Albums-Page" target="_blank"><img src="../Assets/Images/githublogo.png" width="30" height="30" align="right" alt="GitHub"></a>
+            </div>
         </div>
     </footer>
 </html>

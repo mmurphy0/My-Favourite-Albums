@@ -11,45 +11,61 @@
         <script src="../script.js"></script>
     </head>
     <body>
-        <div class="header">
-            <h1>My Favourite Albums</h1>
-        </div>
-        <nav>
-            <ul class="top-level">
-                <li><a href="../index.html">Home</a></li>
-                <li><a href="https://music.apple.com/gb/album/noel-gallaghers-high-flying-birds/1517614387">Open in Apple Music</a></li>
-            </ul>
-        </nav>
+        <header>
+            <div class="header_title">
+                <h1>My Favourite Albums</h1>
+            </div>
+            <nav>
+                <ul class="top-level">
+                    <li><a class="navbarlink" href="../index.html" >Home</a></li>
+                    <li><a class="navbarlink" href="https://music.apple.com/gb/album/noel-gallaghers-high-flying-birds/1517614387">Apple Music</a></li>
+                    <li><a class="navbarlink" href="https://open.spotify.com/album/2IlrWvNA5xmE9Yky7PIBDL">Spotify</a></li>
+                </ul>
+            </nav>
+        </header>
         <div class="centrepage">
-            <div class="albuminfo" style="background-color: rgb(16,8,37);">
-                <div class="left">
-                    <img src="../Assets/Images/noelgallaghershighflyingbirds.jpg" width="300" height="300" alt="Noel Gallagher&#x27;s High Flying Birds (2011) album cover">
-                    <h3 style="color: whitesmoke;">
-                        Noel Gallagher's High Flying Birds<br><br>
-                        2011
-                    </h3>
+            <div class="content">
+                <div class="albuminfo" style="background-color: rgb(16,8,37);">
+                    <div class="left">
+                        <img src="../Assets/Images/noelgallaghershighflyingbirds.jpg" width="300" height="300" alt="Noel Gallagher&#x27;s High Flying Birds (2011) album cover">
+                        <h3 style="color: whitesmoke;">
+                            Noel Gallagher's High Flying Birds<br><br>
+                            2011
+                        </h3>
+                    </div>
+                    <div class="right">
+                        <h3 style="color: whitesmoke;">
+                            1. Everybody's On The Run<br>
+                            2. Dream On<br>
+                            3. If I Had A Gun<br>
+                            4. The Death of You and Me<br>
+                            5. (I Wanna Live In A Dream In My)<br>
+                            Record Machine<br>
+                            6. AKA... What A Life!<br>
+                            7. Soldier Boys and Jesus Freaks<br>
+                            8. AKA... Broken Arrow<br>
+                            9. (Stranded On) The Wrong Beach<br>
+                            10. Stop The Clocks<br><br>
+                        </h3>
+                    </div>
                 </div>
-                <div class="right">
-                    <h3 style="color: whitesmoke;">
-                        1. Everybody's On The Run<br>
-                        2. Dream On<br>
-                        3. If I Had A Gun<br>
-                        4. The Death of You and Me<br>
-                        5. (I Wanna Live In A Dream In My)<br>
-                        Record Machine<br>
-                        6. AKA... What A Life!<br>
-                        7. Soldier Boys and Jesus Freaks<br>
-                        8. AKA... Broken Arrow<br>
-                        9. (Stranded On) The Wrong Beach<br>
-                        10. Stop The Clocks<br><br>
-                    </h3>
-                </div>
+                <div>
+                    <iframe allow="autoplay *; encrypted-media *;" frameborder="0" height="450" class="applemusic" sandbox="allow-forms allow-popups allow-same-origin allow-scripts allow-storage-access-by-user-activation allow-top-navigation-by-user-activation" src="https://embed.music.apple.com/gb/album/noel-gallaghers-high-flying-birds/1517614387"></iframe>
+                </div><br><br>
             </div>
         </div>
     </body>
     <footer>
         <div class="footer_content">
-                <h3>My Favourite Albums</h3></a>
+            <div class="leftfooter" style="margin-bottom: 35px;">
+                <h2>My Favourite Albums</h2>
+            </div>
+            <div class="rightfooter" style="min-width: 200px">
+                <a class="footerlink" href="../index.html">Home</a><br>
+                <a class="footerlink" href="https://music.apple.com/gb/album/noel-gallaghers-high-flying-birds/1517614387">Listen on Apple Music</a><br>
+                <a class="footerlink" href="https://open.spotify.com/album/2IlrWvNA5xmE9Yky7PIBDL">Listen on Spotify</a><br><br>
+                <a class="footerlink" href="https://github.com/mmurphy0/Favourite-Albums-Page" target="_blank"><img src="../Assets/Images/githublogo.png" width="30" height="30" align="right" alt="GitHub"></a>
+            </div>
         </div>
     </footer>
 </html>

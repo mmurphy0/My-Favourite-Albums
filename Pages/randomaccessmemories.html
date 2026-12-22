@@ -7,52 +7,68 @@
         <link rel="stylesheet" href="../css/album pages/colours.css">
         <link rel="stylesheet" href="../css/album pages/fonts.css">
         <link rel="icon" href="../Assets/Images/icon.png">
-        <meta name="viewport" content="width=device-width initial-scale=1.0">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <script src="../script.js"></script>
     </head>
     <body>
-        <div class="header">
-            <h1>My Favourite Albums</h1>
-        </div>
-        <nav>
-            <ul class="top-level">
-                <li><a href="../index.html">Home</a></li>
-                <li><a href="https://music.apple.com/gb/album/random-access-memories/617154241">Open in Apple Music</a></li>
-            </ul>
-        </nav>
+        <header>
+            <div class="header_title">
+                <h1>My Favourite Albums</h1>
+            </div>
+            <nav>
+                <ul class="top-level">
+                    <li><a class="navbarlink" href="../index.html" >Home</a></li>
+                    <li><a class="navbarlink" href="https://music.apple.com/gb/album/random-access-memories/617154241">Apple Music</a></li>
+                    <li><a class="navbarlink" href="https://open.spotify.com/album/4m2880jivSbbyEGAKfITCa">Spotify</a></li>
+                </ul>
+            </nav>
+        </header>
         <div class="centrepage">
-            <div class="albuminfo" style="background-color: rgb(20,14,13);">
-                <div class="left">
-                    <img src="../Assets/Images/randomaccessmemories.jpeg" width="300" height="300" alt="Random Access Memories album cover by Daft Punk">
-                    <h3 style="color: white;">
-                        Random Access Memories<br>
-                        Daft Punk<br><br>
-                        2013
-                    </h3>
+            <div class="content">
+                <div class="albuminfo" style="background-color: rgb(20,14,13);">
+                    <div class="left">
+                        <img src="../Assets/Images/randomaccessmemories.jpeg" width="300" height="300" alt="Random Access Memories album cover by Daft Punk">
+                        <h3 style="color: white;">
+                            Random Access Memories<br>
+                            Daft Punk<br><br>
+                            2013
+                        </h3>
+                    </div>
+                    <div class="right">
+                        <h3 style="color: white;">
+                            1. Give Life Back to Music<br>
+                            2. The Game of Love<br>
+                            3. Giorgio by Moroder<br>
+                            4. Within<br>
+                            5. Instant Crush<br>
+                            6. Lose Yourself to Dance<br>
+                            7. Touch<br>
+                            8. Get Lucky<br>
+                            9. Beyond<br>
+                            10. Motherboard<br>
+                            11. Fragments of Time<br>
+                            12. Doin' it Right<br>
+                            13. Contact
+                        </h3>
+                    </div>
                 </div>
-                <div class="right">
-                    <h3 style="color: white;">
-                        1. Give Life Back to Music<br>
-                        2. The Game of Love<br>
-                        3. Giorgio by Moroder<br>
-                        4. Within<br>
-                        5. Instant Crush<br>
-                        6. Lose Yourself to Dance<br>
-                        7. Touch<br>
-                        8. Get Lucky<br>
-                        9. Beyond<br>
-                        10. Motherboard<br>
-                        11. Fragments of Time<br>
-                        12. Doin' it Right<br>
-                        13. Contact
-                    </h3>
-                </div>
+                <div>
+                    <iframe allow="autoplay *; encrypted-media *;" frameborder="0" height="450" class="applemusic" sandbox="allow-forms allow-popups allow-same-origin allow-scripts allow-storage-access-by-user-activation allow-top-navigation-by-user-activation" src="https://embed.music.apple.com/gb/album/random-access-memories/617154241"></iframe>
+                </div><br><br>
             </div>
         </div>
     </body>
     <footer>
         <div class="footer_content">
-                <h3>My Favourite Albums</h3></a>
+            <div class="leftfooter" style="margin-bottom: 35px;">
+                <h2>My Favourite Albums</h2>
+            </div>
+            <div class="rightfooter" style="min-width: 200px">
+                <a class="footerlink" href="../index.html">Home</a><br>
+                <a class="footerlink" href="https://music.apple.com/gb/album/random-access-memories/617154241">Listen on Apple Music</a><br>
+                <a class="footerlink" href="https://open.spotify.com/album/4m2880jivSbbyEGAKfITCa">Listen on Spotify</a><br><br>
+                <a class="footerlink" href="https://github.com/mmurphy0/Favourite-Albums-Page" target="_blank"><img src="../Assets/Images/githublogo.png" width="30" height="30" align="right" alt="GitHub"></a>
+            </div>
         </div>
     </footer>
 </html>
