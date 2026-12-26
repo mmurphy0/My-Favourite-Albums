@@ -7,6 +7,8 @@ const definitelymaybe_images = ["../Assets/Images/definitelymaybe.jpg","../Asset
 
 const beherenow_images = ["../Assets/Images/beherenow.jpg", "../Assets/Images/beherenow-back.jpg"]
 
+const themasterplan_images = ["../Assets/Images/themasterplan.jpg","../Assets/Images/themasterplan-back.jpg"]
+
 // function
 function next(images, image) {
     img_index++;
