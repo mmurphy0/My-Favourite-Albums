@@ -11,6 +11,8 @@ const themasterplan_images = ["../assets/images/frontcovers/themasterplan.jpg","
 
 const standingontheshoulderofgiants_images = ["../assets/images/frontcovers/standingontheshoulderofgiants.jpg", "../assets/images/backcovers/standingontheshoulderofgiants-back.jpg"]
 
+const heathenchemistry_images = ["../assets/images/frontcovers/heathenchemistry.jpg","../assets/images/backcovers/heathenchemistry-back.jpg"]
+
 // function
 function next(images, image) {
     img_index++;
