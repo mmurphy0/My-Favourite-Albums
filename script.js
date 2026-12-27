@@ -13,6 +13,8 @@ const standingontheshoulderofgiants_images = ["../assets/images/frontcovers/stan
 
 const heathenchemistry_images = ["../assets/images/frontcovers/heathenchemistry.jpg","../assets/images/backcovers/heathenchemistry-back.jpg"]
 
+const dontbelievethetruth_images = ["../assets/images/frontcovers/dontbelievethetruth.jpg","../assets/images/backcovers/dontbelievethetruth-back.jpg"]
+
 // function
 function next(images, image) {
     img_index++;
