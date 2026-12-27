@@ -17,6 +17,8 @@ const dontbelievethetruth_images = ["../assets/images/frontcovers/dontbelievethe
 
 const digoutyoursoul_images = ["../assets/images/frontcovers/digoutyoursoul.jpg","../assets/images/backcovers/digoutyoursoul-back.jpg"]
 
+const knebworth1996_images = ["../assets/images/frontcovers/knebworth1996.jpg","../assets/images/backcovers/knebworth1996-back.jpg"]
+
 // function
 function next(images, image) {
     img_index++;
