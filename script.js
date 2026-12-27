@@ -21,6 +21,8 @@ const knebworth1996_images = ["../assets/images/frontcovers/knebworth1996.jpg","
 
 const nghfb_images = ["../assets/images/frontcovers/noelgallaghershighflyingbirds.jpg","../assets/images/backcovers/nghfb-back.jpg"]
 
+const chasingyesterday_images = ["../assets/images/frontcovers/chasingyesterday.jpg","../assets/images/backcovers/chasingyesterday-back.jpg"]
+
 // function
 function next(images, image) {
     img_index++;
