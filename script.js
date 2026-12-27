@@ -23,6 +23,8 @@ const nghfb_images = ["../assets/images/frontcovers/noelgallaghershighflyingbird
 
 const chasingyesterday_images = ["../assets/images/frontcovers/chasingyesterday.jpg","../assets/images/backcovers/chasingyesterday-back.jpg"]
 
+const councilskies_images = ["../assets/images/frontcovers/councilskies.jpg",'../assets/images/backcovers/councilskies-back.jpg']
+
 // function
 function next(images, image) {
     img_index++;
