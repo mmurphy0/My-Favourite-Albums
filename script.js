@@ -19,6 +19,8 @@ const digoutyoursoul_images = ["../assets/images/frontcovers/digoutyoursoul.jpg"
 
 const knebworth1996_images = ["../assets/images/frontcovers/knebworth1996.jpg","../assets/images/backcovers/knebworth1996-back.jpg"]
 
+const nghfb_images = ["../assets/images/frontcovers/noelgallaghershighflyingbirds.jpg","../assets/images/backcovers/nghfb-back.jpg"]
+
 // function
 function next(images, image) {
     img_index++;
