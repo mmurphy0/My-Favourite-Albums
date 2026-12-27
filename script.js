@@ -15,6 +15,8 @@ const heathenchemistry_images = ["../assets/images/frontcovers/heathenchemistry.
 
 const dontbelievethetruth_images = ["../assets/images/frontcovers/dontbelievethetruth.jpg","../assets/images/backcovers/dontbelievethetruth-back.jpg"]
 
+const digoutyoursoul_images = ["../assets/images/frontcovers/digoutyoursoul.jpg","../assets/images/backcovers/digoutyoursoul-back.jpg"]
+
 // function
 function next(images, image) {
     img_index++;
