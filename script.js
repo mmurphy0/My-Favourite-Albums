@@ -31,6 +31,10 @@ const asyouwere_images = ["../assets/images/frontcovers/asyouwere.jpg","../asset
 
 const whymewhynot_images = ["../assets/images/frontcovers/whymewhynot.jpg","../assets/images/backcovers/whymewhynot-back.jpg"]
 
+const lgmtv_images = ["../assets/images/frontcovers/liamgallaghermtvunplugged.jpeg","../assets/images/backcovers/lgmtv-back.jpg"]
+
+const thestoneroses_images = ["../assets/images/frontcovers/thestoneroses.jpg","../assets/images/backcovers/thestoneroses-back.jpg"]
+
 // function
 function next(images, image) {
     img_index++;
