@@ -25,6 +25,8 @@ const chasingyesterday_images = ["../assets/images/frontcovers/chasingyesterday.
 
 const councilskies_images = ["../assets/images/frontcovers/councilskies.jpg",'../assets/images/backcovers/councilskies-back.jpg']
 
+const backthewaywecame_images = ["../assets/images/frontcovers/backthewaywecame.jpg","../assets/images/backcovers/backthewaywecame-back.jpg"]
+
 // function
 function next(images, image) {
     img_index++;
