@@ -29,6 +29,8 @@ const backthewaywecame_images = ["../assets/images/frontcovers/backthewaywecame.
 
 const asyouwere_images = ["../assets/images/frontcovers/asyouwere.jpg","../assets/images/backcovers/asyouwere-back.jpeg"]
 
+const whymewhynot_images = ["../assets/images/frontcovers/whymewhynot.jpg","../assets/images/backcovers/whymewhynot-back.jpg"]
+
 // function
 function next(images, image) {
     img_index++;
