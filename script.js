@@ -35,6 +35,8 @@ const lgmtv_images = ["../assets/images/frontcovers/liamgallaghermtvunplugged.jp
 
 const thestoneroses_images = ["../assets/images/frontcovers/thestoneroses.jpg","../assets/images/backcovers/thestoneroses-back.jpg"]
 
+const thebends_images = ["../assets/images/frontcovers/thebends.jpg","../assets/images/backcovers/thebends-back.jpg"]
+
 // function
 function next(images, image) {
     img_index++;
