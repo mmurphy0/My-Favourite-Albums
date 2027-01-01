@@ -47,6 +47,8 @@ const whateverpeoplesay_images = ["../assets/images/frontcovers/whateverpeoplesa
 
 const favouriteworstnightmare_images = ["../assets/images/frontcovers/favouriteworstnightmare.jpg","../assets/images/backcovers/favouriteworstnightmare-back.jpg"]
 
+const am_images = ["../assets/images/frontcovers/am.jpg","../assets/images/backcovers/am-back.jpg"]
+
 // function
 function next(images, image) {
     img_index++;
