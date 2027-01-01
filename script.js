@@ -41,6 +41,8 @@ const okcomputer_images = ["../assets/images/frontcovers/okcomputer.jpg","../ass
 
 const kida_images = ["../assets/images/frontcovers/kida.jpeg","../assets/images/backcovers/kida-back.jpg"]
 
+const inrainbows_images = ["../assets/images/frontcovers/Inrainbowscover.jpg","../assets/images/backcovers/inrainbows-back.jpg"]
+
 // function
 function next(images, image) {
     img_index++;
