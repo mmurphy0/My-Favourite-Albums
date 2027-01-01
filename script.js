@@ -39,6 +39,8 @@ const thebends_images = ["../assets/images/frontcovers/thebends.jpg","../assets/
 
 const okcomputer_images = ["../assets/images/frontcovers/okcomputer.jpg","../assets/images/backcovers/okcomputer-back.jpg"]
 
+const kida_images = ["../assets/images/frontcovers/kida.jpeg","../assets/images/backcovers/kida-back.jpg"]
+
 // function
 function next(images, image) {
     img_index++;
