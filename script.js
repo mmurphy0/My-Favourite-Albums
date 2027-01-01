@@ -43,6 +43,8 @@ const kida_images = ["../assets/images/frontcovers/kida.jpeg","../assets/images/
 
 const inrainbows_images = ["../assets/images/frontcovers/Inrainbowscover.jpg","../assets/images/backcovers/inrainbows-back.jpg"]
 
+const whateverpeoplesay_images = ["../assets/images/frontcovers/whateverpeoplesayiamthatswhatimnot.jpeg","../assets/images/backcovers/whateverpeoplesayiam-back.jpg"]
+
 // function
 function next(images, image) {
     img_index++;
