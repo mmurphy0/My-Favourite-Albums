@@ -37,6 +37,8 @@ const thestoneroses_images = ["../assets/images/frontcovers/thestoneroses.jpg","
 
 const thebends_images = ["../assets/images/frontcovers/thebends.jpg","../assets/images/backcovers/thebends-back.jpg"]
 
+const okcomputer_images = ["../assets/images/frontcovers/okcomputer.jpg","../assets/images/backcovers/okcomputer-back.jpg"]
+
 // function
 function next(images, image) {
     img_index++;
