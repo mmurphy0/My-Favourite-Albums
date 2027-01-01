@@ -40,6 +40,14 @@ header {
     transform: scale(1.01);
 }
 
+.albumcover {
+    transition: 0.12 ease;
+}
+
+.albumcover:hover {
+    transform: scale(1.035);
+}
+
 @media (max-width: 600px) {
     .container {
         flex-direction: column;
