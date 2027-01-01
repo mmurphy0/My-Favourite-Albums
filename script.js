@@ -45,6 +45,8 @@ const inrainbows_images = ["../assets/images/frontcovers/Inrainbowscover.jpg",".
 
 const whateverpeoplesay_images = ["../assets/images/frontcovers/whateverpeoplesayiamthatswhatimnot.jpeg","../assets/images/backcovers/whateverpeoplesayiam-back.jpg"]
 
+const favouriteworstnightmare_images = ["../assets/images/frontcovers/favouriteworstnightmare.jpg","../assets/images/backcovers/favouriteworstnightmare-back.jpg"]
+
 // function
 function next(images, image) {
     img_index++;
